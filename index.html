@@ -110,6 +110,7 @@
 
         input[type="text"],
         input[type="email"],
+        input[type="tel"],
         textarea {
             width: 100%;
             padding: 10px;
@@ -124,6 +125,33 @@
             border-color: #2c3e50;
             outline: none;
         }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 8px;
+            padding: 4px 0;
+            cursor: pointer;
+        }
+
+        .checkbox-item input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            min-width: 20px;
+            margin: 0;
+            cursor: pointer;
+            accent-color: #27ae60;
+        }
+
+        .checkbox-item label {
+            display: inline;
+            margin: 0;
+            font-weight: normal;
+            line-height: 1.4;
+            cursor: pointer;
+        }
+
 
         footer {
             text-align: center;
@@ -179,6 +207,7 @@
 
             input[type="text"],
             input[type="email"],
+            input[type="tel"],
             textarea {
                 font-size: 16px;
             }
@@ -210,7 +239,7 @@
         <section id="o-mnie">
             <h2>Oferujemy</h2>
             <p>Kompleksową obsługę formalności, projektowanie instalacji oraz montaż stacji ładowania pojazdów.</p>
-            <p>Systemy ładowania pojazdów dla domów jednorodzinnych, budynków wielorodzinnych mieszkalnych oraz dla przedsiębiorstw.</p></p>
+            <p>Systemy ładowania pojazdów dla domów jednorodzinnych, budynków wielorodzinnych mieszkalnych oraz dla przedsiębiorstw.</p>
             <p>Zadzwoń lub wypełnij formularz, a my zajmiemy się resztą.</p>
             <p>&#9743; <strong>+48 571 255 023 </strong></p>
         </section>
@@ -233,12 +262,61 @@
 
                 <div class="form-group">
                     <label for="email">Adres e-mail:</label>
-                    <input type="email" id="email" name="email" placeholder="twoj@email.pl" required>
+                    <input type="email" id="email" name="email" placeholder="twoj@email.pl">
+                </div>
+
+                 <div class="form-group">
+                    <label for="tel">Telefon:</label>
+                    <input type="tel" id="tel" name="telefon" placeholder="500 600 700">
                 </div>
 
                 <div class="form-group">
+                <label>Obszar zainteresowania:</label>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="opcja1" name="obszar_zainteresowania" value="Ładowarka do domu">
+                    <label for="opcja1">Ładowarka do domu</label>
+                </div>
+
+                <div class="checkbox-item">
+                    <input type="checkbox" id="opcja2" name="obszar_zainteresowania" value="Ładowarka dla miejsca postojowego">
+                    <label for="opcja2">Ładowarka dla miejsca postojowego w budynku wielorodzinnym</label>
+                </div>
+
+                <div class="checkbox-item">
+                    <input type="checkbox" id="opcja8" name="obszar_zainteresowania" value="Ładowarka dla miejsca postojowego">
+                    <label for="opcja8">Instalacja elektryczna przewidziana do podłączania ładowarki mobilnej</label>
+                </div>
+
+                <div class="checkbox-item">
+                    <input type="checkbox" id="opcja3" name="obszar_zainteresowania" value="Ekspertyza techniczna">
+                    <label for="opcja3">Ekspertyza techniczna</label>
+                </div>
+
+                <div class="checkbox-item">
+                    <input type="checkbox" id="opcja4" name="obszar_zainteresowania" value="Projekt wykonawczy">
+                    <label for="opcja4">Projekt wykonawczy</label>
+                </div>
+
+                <div class="checkbox-item">
+                    <input type="checkbox" id="opcja5" name="obszar_zainteresowania" value="Projekt wykonawczy">
+                    <label for="opcja5">Wielostanowiskowe systemy ładowania</label>
+                </div>
+            
+                <div class="checkbox-item">
+                    <input type="checkbox" id="opcja6" name="obszar_zainteresowania" value="Projekt wykonawczy">
+                    <label for="opcja6">Rekonfiguracja ładowarki dla ładowania z OZE lub korzystania z cen taryf dynamicznych</label>
+                </div>
+
+                <div class="checkbox-item">
+                    <input type="checkbox" id="opcja7" name="obszar_zainteresowania" value="Projekt wykonawczy">
+                    <label for="opcja7">Inne, wpisz poniżej</label>
+                </div>
+</div>
+
+                <div class="form-group">
                     <label for="wiadomosc">Wiadomość:</label>
-                    <textarea id="wiadomosc" name="wiadomosc" rows="5" placeholder="Treść Twojej wiadomości..." required></textarea>
+                    <textarea id="wiadomosc" name="wiadomosc" rows="5" placeholder="Wpisz dodatkowe informacje lub pytania" required></textarea>
                 </div>
 
                 <button type="submit">Wyślij wiadomość</button>
